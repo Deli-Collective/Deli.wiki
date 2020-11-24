@@ -2,7 +2,8 @@ Asset readers are the fundamental components of Deli. They create instances of t
 
 ### Example
 ```cs
-// This is the quick way of adding an asset reader. The only requirement is to have a parameterless constructor.
+// This is the quick way of adding an asset reader.
+// The only requirement is to have a parameterless constructor.
 [QuickUnnamedBind]
 public class CsvAssetReader : IAssetReader<string[,]>
 {

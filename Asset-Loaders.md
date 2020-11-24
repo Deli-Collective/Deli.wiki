@@ -6,7 +6,7 @@ This allows for a couple things:
 
 ### Example of an asset loader
 ```CS
-// This is the quick way of adding an asset loader. It requires you to have an empty constructor, but is very simple.
+// This is the quick way of adding an asset loader. It requires you to have an parameterless constructor, but is very simple.
 [QuickNamedBind("Level")]
 public class LevelModuleLoader : IAssetLoader
 {

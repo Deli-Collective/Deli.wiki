@@ -38,7 +38,7 @@ public class MyJsonModuleLoader : IAssetLoader
         // MyJson, wrapped in 2 layers of option.
         // outer: the success of the 'Get' (raw IO).
         // inner: the success of the 'JObject' and 'MyJson' parse.
-        Option<Option<MyJson>> content = mod.Resources.Get<Option<MyJson>>();
+        Option<Option<MyJson>> content = mod.Resources.Get<Option<MyJson>>(path);
 
         // Converts the nested option to a singular option.
         // It now represents the inner and outer layer combined.

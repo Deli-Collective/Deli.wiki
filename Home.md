@@ -1,1 +1,1 @@
-Welcome to the H3ModFramework wiki!
+Welcome to the Deli wiki!
